@@ -1,0 +1,22 @@
+{
+  "name": "cookies-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/tonyvargas8111-glitch/cookies-challenge#readme",
+  "bugs": {
+    "url": "https://github.com/tonyvargas8111-glitch/cookies-challenge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonyvargas8111-glitch/cookies-challenge.git"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1"
+  }
+}
